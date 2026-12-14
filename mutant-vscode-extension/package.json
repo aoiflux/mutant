@@ -689,7 +689,7 @@
         "@typescript-eslint/eslint-plugin": "^8.2.0",
         "@typescript-eslint/parser": "^8.2.0",
         "@vscode/test-electron": "^2.5.2",
-        "@vscode/vsce": "^3.2.0",
+        "@vscode/vsce": "^4.1.1",
         "esbuild": "^0.28.1",
         "eslint": "^9.8.0",
         "glob": "^11.0.3",
