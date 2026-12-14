@@ -15,7 +15,7 @@ require (
 	github.com/chzyer/readline v1.5.1
 	github.com/emersion/go-msgauth v0.7.0
 	github.com/google/gopacket v1.1.19
-	github.com/klauspost/compress v1.19.2
+	github.com/klauspost/compress v1.20.2
 	github.com/klauspost/cpuid/v2 v2.4.0
 	github.com/open-policy-agent/opa v1.19.0
 	github.com/saferwall/pe v1.6.5
